@@ -34,9 +34,6 @@ I love designing modules that automate real-world business processes, from e-inv
 
 ### ⚡ [Interactive, Talking Portfolio](https://github.com/Zero056/hazem)
 
-A portfolio that introduces me instead of just listing facts. **Zer0**, a lightning-powered character, talks you through my work in **English or Arabic** (with RTL layout and voice), reacts to your cursor, and reads any text you click.
-
-**Built with:** React · TypeScript · Vite · Tailwind CSS · Framer Motion · GSAP · Web Speech and Web Audio APIs
 
 👉 [Live demo](https://zero056.github.io/hazem/) · [العربية](https://zero056.github.io/hazem/?lang=ar) · [Source](https://github.com/Zero056/hazem)
 

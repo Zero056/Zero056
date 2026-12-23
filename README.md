@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://zero056.github.io/hazem/"><img src="https://img.shields.io/badge/Portfolio-zero056.github.io%2Fhazem-F5C518?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/hazem-sharaf-221b2b210/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:hazemsharf56@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:hazemsharaf56@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
@@ -54,13 +54,23 @@ I love designing modules that automate real-world business processes, from e-inv
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zero056&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 </p>
 
+| App | What it does | Language |
+| --- | --- | --- |
+| [Zero Touch](https://github.com/Zero056/Zero-Touch) | Turns PDFs, scans, images and audio into ERPNext draft documents, with human review | Python |
+| [Support Hub](https://github.com/Zero056/support_hub) | Customer support platform for Frappe / ERPNext | Python |
+| [Customer Portal](https://github.com/Zero056/customer_portal) | The customer-facing side of Support Hub | JavaScript |
+| [Business Radar](https://github.com/Zero056/business_radar) | Monitors ERPNext for operational and financial risks | Python |
+| [Smart Code](https://github.com/Zero056/smart_code) | Static impact analysis for Frappe / ERPNext apps | Python |
+| [ERPNext MCP Server](https://github.com/Zero056/Mcp) | Gives AI assistants permission-controlled access to ERPNext | Python |
+| [TireHub Driver](https://github.com/Zero056/tirehub_driver) | Flutter delivery app for drivers, on an ERPNext backend | Dart |
+
 ## 💡 Fun fact
 
 I enjoy solving complex business logic with simple, maintainable code.
 
 ## 📫 Reach me
 
-- 📧 Email: [hazemsharf56@gmail.com](mailto:hazemsharf56@gmail.com)
+- 📧 Email: [hazemsharaf56@gmail.com](mailto:hazemsharaf56@gmail.com)
 - 💼 LinkedIn: [hazem-sharaf](https://www.linkedin.com/in/hazem-sharaf-221b2b210/)
 - 🌐 Portfolio: [zero056.github.io/hazem](https://zero056.github.io/hazem/)
 - 🐙 GitHub: [Zero056](https://github.com/Zero056)

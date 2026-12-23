@@ -32,8 +32,6 @@ I love designing modules that automate real-world business processes, from e-inv
 
 ## ⭐ Featured project
 
-### ⚡ [Interactive, Talking Portfolio](https://github.com/Zero056/hazem)
-
 
 👉 [Live demo](https://zero056.github.io/hazem/) · [العربية](https://zero056.github.io/hazem/?lang=ar) · [Source](https://github.com/Zero056/hazem)
 
